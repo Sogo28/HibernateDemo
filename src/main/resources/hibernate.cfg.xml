@@ -1,0 +1,16 @@
+<hibernate-configuration>
+    <session-factory>
+        <!-- Paramètres de connexion -->
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+
+        <!-- Création automatique de tables, et mise à jour si existante -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- dialogue de communication lié au légers changements de sql -->
+        <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+
+        <!-- Affichage de logs dans un bon format -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+    </session-factory>
+</hibernate-configuration>
